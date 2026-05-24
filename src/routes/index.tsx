@@ -12,12 +12,6 @@ import { CursorHearts } from "@/components/CursorHearts";
 import { Confetti } from "@/components/Confetti";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Happy Birthday Vel — A Hello Kitty Wonderland 💖" },
-      { name: "description", content: "A pink Hello Kitty themed birthday surprise for Princess Veleria." },
-    ],
-  }),
   component: Index,
 });
 
